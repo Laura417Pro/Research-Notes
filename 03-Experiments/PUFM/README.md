@@ -1,5 +1,7 @@
 # PUFM 实验记录
 
+[各次训练源码](code/) · [第 500 轮评估脚本](code/pu1k-4x-EmMVH1/eval500-mcjRQb/) · [官方权重复现脚本](code/reproduction-20261215/) · [版本说明](code/README.md)
+
 [查看 4× 和 16× 无噪声评估](evaluation.md)
 
 ## 训练进度
@@ -8,7 +10,7 @@
 
 | 运行 | Epoch | 训练损失 | 测试 CD |
 |---|---:|---:|---:|
-| [pu1k-4x-EmMVH1](pu1k-4x-EmMVH1.csv) | 500/500 | 2.6310e+02 | 1.2159e-04 |
+| [pu1k-4x-EmMVH1](pu1k-4x-EmMVH1.csv) · [源码](code/pu1k-4x-EmMVH1/src/) | 500/500 | 2.6310e+02 | 1.2159e-04 |
 
 ## 4× 自训练与官方权重评估
 
